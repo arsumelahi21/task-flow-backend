@@ -60,7 +60,7 @@ It provides secure authentication, project and task management, and structured A
 ```bash
 mkdir task-flow-backend
 cd task-flow-backend
-git clone <your-repo-url>
+git clone https://github.com/arsumelahi21/task-flow-backend.git
 ```
 
 ---
